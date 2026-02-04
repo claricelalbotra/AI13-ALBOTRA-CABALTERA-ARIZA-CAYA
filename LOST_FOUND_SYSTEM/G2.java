@@ -16,7 +16,7 @@ class Items {
         this.name = name;
         this.description = description;
         this.date = date;
-        this.location = location;
+        this.location = location;,kjjj
         this.status = status;
     }
     //Get the ID
