@@ -243,7 +243,7 @@ private static void updateItem(List<Items> clar, Scanner scn) {
                 }
             }
 
-            System.out.println("ITEM UPDATED SUCCESSFULLY!");
+            System.out.println("ITEM UPDATED SUCCESSFULLY!vvvvvvv v bv");
             updated = true;
             break;
         }
