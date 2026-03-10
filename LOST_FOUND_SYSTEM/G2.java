@@ -186,7 +186,7 @@ private static void addItem(List<Items> clar, Scanner scn, int id) {
     // If no match, add the new item to the list
     if (!match) {
         clar.add(new Items(id, name, description, date, location, status));
-        System.out.println("ITEM ADDED SUCCESSFULLY!");
+        System.out.println("ITEM ADDED SUCCESSFULLY!!");
     } 
 
     System.out.println();
@@ -249,7 +249,7 @@ private static void updateItem(List<Items> clar, Scanner scn) {
         }
     }
     if (!updated) {
-        System.out.println("ITEM NOT FOUND!");
+        System.out.println("ITEM NOT FOUND!!!");
     }
     System.out.println();
 }
